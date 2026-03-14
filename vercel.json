@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/marvin-search-prototype.html",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
+}
